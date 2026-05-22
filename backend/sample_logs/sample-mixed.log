@@ -1,0 +1,3 @@
+{"timestamp":"2026-05-16T13:02:00Z","level":"INFO","service":"api-gateway","message":"healthy heartbeat"}
+2026-05-16T13:02:30Z CRITICAL payments provider outage detected
+this line is intentionally malformed for parser demo

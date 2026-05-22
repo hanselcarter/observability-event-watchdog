@@ -1,0 +1,3 @@
+2026-05-16T13:01:00Z INFO api-gateway request completed in 82ms
+2026-05-16 13:01:10 [ERROR] payments - authorization failed for checkout request
+WARN worker retry queue depth high
